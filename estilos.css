@@ -1,0 +1,15 @@
+:root { --verde: #0f766e; --texto: #1f2937; --suave: #6b7280; --fondo: #f6faf9; --borde: #e5e7eb; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--texto); background: var(--fondo); line-height: 1.6; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
+header { text-align: center; margin-bottom: 28px; }
+h1 { font-size: 1.9rem; margin: 8px 0 4px; }
+h2 { font-size: 1.2rem; margin-top: 28px; color: var(--verde); }
+.tarjeta { background: #fff; border: 1px solid var(--borde); border-radius: 14px; padding: 24px; margin-bottom: 20px; }
+.boton { display: inline-block; background: var(--verde); color: #fff; text-decoration: none; padding: 14px 28px; border-radius: 10px; font-weight: 600; font-size: 1.05rem; }
+.boton:hover { filter: brightness(1.1); }
+.centro { text-align: center; }
+.suave { color: var(--suave); font-size: .95rem; }
+a { color: var(--verde); }
+footer { text-align: center; color: var(--suave); font-size: .9rem; margin-top: 32px; }
+ul { padding-left: 22px; }
